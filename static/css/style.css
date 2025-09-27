@@ -1,0 +1,35 @@
+/* General body styling */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Card styling for forms */
+.card {
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Buttons */
+.btn {
+  border-radius: 0.5rem;
+  font-weight: 600;
+}
+
+/* Headings */
+h1, h3 {
+  font-weight: bold;
+}
+
+/* Center forms vertically on the page */
+form-container {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Alert spacing */
+.alert {
+  margin-top: 1rem;
+}
